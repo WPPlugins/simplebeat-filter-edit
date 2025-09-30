@@ -1,0 +1,392 @@
+/* Estilo general */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f7f7f7;
+  color: #333;
+}
+
+/* Encabezado */
+.header_prbe {
+  background-color: #fff;
+  padding: 20px;
+  border-left: 5px solid #007cba;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.header_prbe h1 {
+  margin-bottom: 5px;
+  font-size: 24px;
+}
+
+.header_prbe pre {
+  font-size: 12px;
+  margin: 0;
+  color: #666;
+}
+
+.header_prbe h3 {
+  font-weight: 300;
+  font-size: 16px;
+  margin-top: 5px;
+}
+
+/* Secciones */
+.prbulkedit_section {
+  background: #fff;
+  padding: 10px;
+  margin-bottom: 2px;
+  border: 1px solid #e1e1e1;
+  border-radius: 5px;
+}
+
+/* Títulos de sección */
+.prbulkedit_section h2 {
+  margin-top: 0;
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 5px;
+  font-size: 20px;
+}
+
+/* Campos de formulario */
+.form_field,
+#target_ids,
+#taxonomies_div > div,
+#pricediv > div {
+  margin-top: 15px;
+}
+
+label {
+  display: inline-block;
+  margin-bottom: 5px;
+  font-weight: 600;
+  margin-right: 10px;
+}
+
+input[type="text"],
+input[type="number"],
+select {
+  width: 100%;
+  max-width: 400px;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  margin-bottom: 15px;
+  font-size: 14px;
+  display: block;
+}
+
+/* Inputs en línea (radio y checkbox) */
+input[type="radio"],
+input[type="checkbox"] {
+  margin-right: 5px;
+  transform: scale(1.1);
+}
+
+input[type="radio"] + label,
+input[type="checkbox"] + label {
+  display: inline-block;
+  margin-right: 15px;
+  font-weight: normal;
+}
+
+/* Grupos visuales */
+#edit_categories,
+#edit_tags,
+#edit_prices,
+#woopy_sale_price {
+  margin-top: 20px;
+  padding: 6px 6px;
+  background: #f9f9f9;
+ /* border-left: 3px solid #007cba;*/
+}
+
+/* Botón */
+input[type="submit"].button-primary {
+  background: #007cba;
+  color: white;
+  border: none;
+  padding: 3px 20px;
+  font-size: 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+input[type="submit"].button-primary:hover {
+  background: #005a99;
+}
+
+/* No alterar elementos ocultos */
+.hidden_div,
+.hidden {
+  display: none;
+}
+
+/* Extra: IDs específicos */
+#target_ids label,
+#target_ids input {
+  display: inline-block;
+}
+
+
+/* ADDED BY CLIENT */
+.hidden_div {
+  display: block !important;
+}
+
+#or_filter_prcat, #or_filter_prtag{
+    margin-left: 5px;
+}
+
+
+/* RADIO ICONS */
+
+input[type="radio"] {
+  appearance: none; /* Quita el estilo por defecto */
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  width: 10px;
+  height: 16px;
+
+  /*border: 2px solid #007cba;*/
+  border-radius: 5px; /* → Esto da el efecto "cuadrado con bordes redondeados" */
+  cursor: pointer;
+  position: relative;
+  vertical-align: middle;
+  transition: all 0.2s ease;
+}
+
+/* INFO PAGE */
+
+.documentation {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 17px; /* Aumentamos tamaño base */
+  line-height: 1.75; /* Mejor legibilidad */
+  color: #2c3e50;
+  max-width: 800px;
+  margin-left: 25px;
+  padding: 2rem;
+  background-color: #fefefe;
+  border-radius: 12px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.08);
+}
+
+/*
+.documentation {
+      font-family: 'Segoe UI', sans-serif;
+      line-height: 1.6;
+      color: #2c3e50;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 2rem;
+      background-color: #fefefe;
+      border-radius: 12px;
+      box-shadow: 0 0 12px rgba(0, 0, 0, 0.08);
+    }
+*/
+    .documentation h1,
+    .documentation h2 {
+      color: #1a1a1a;
+      margin-top: 2rem;
+    }
+
+    .documentation h1 {
+      font-size: 2rem;
+      border-bottom: 2px solid #ccc;
+      padding-bottom: 0.5rem;
+    }
+
+    .documentation h2 {
+      font-size: 1.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .documentation h3{
+      font-size: 1.2rem;
+      color: #34495e;
+      margin-top: 1rem;
+    }
+    
+    .documentation h4 {
+       font-size: .9rem;
+      color: #34495e;
+      margin-top: 1rem;
+    }
+
+    .documentation ul {
+      padding-left: 1.2rem;
+      list-style-type: disc;
+    }
+    .documentation ul li{
+      font-size: .8rem;
+    }
+
+    .documentation p {
+      margin: 0.5rem 0;
+    }
+
+    .documentation code {
+      background-color: #ecf0f1;
+      padding: 0.2rem 0.4rem;
+      border-radius: 4px;
+      font-family: monospace;
+      font-size: 0.95rem;
+    }
+
+    /* GO PRO !*/
+
+    .woopy-pro-upgrade {
+  background-color: #fefefe;
+  border: 1px solid #ccd0d4;
+  padding: 24px;
+  border-radius: 8px;
+  max-width: 700px;
+  margin: 2rem auto;
+  font-family: Verdana, Geneva, sans-serif;
+  font-size: 15px;
+  color: #333;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.woopy-pro-upgrade h2 {
+  font-size: 20px;
+  margin-bottom: 1rem;
+  color: #0073aa;
+}
+
+.woopy-pro-upgrade ul {
+  margin-left: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+
+.woopy-pro-upgrade ul li {
+  margin: 0.4rem 0;
+  list-style: none;
+}
+
+.woopy-pro-upgrade a {
+  background-color: #0073aa;
+  color: #fff;
+  padding: 10px 18px;
+  text-decoration: none;
+  border-radius: 4px;
+  display: inline-block;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.woopy-pro-upgrade a:hover {
+  background-color: #005d8f;
+}
+
+div#subheader{
+ margin: 2em 0; 
+ padding: 1.5em; 
+ background: #f9f9f9; 
+}
+
+
+div#woopy-upgrade-page{
+  max-width: 800px; 
+  margin: 0 auto; 
+  padding: 2em; 
+  font-family: sans-serif;
+}
+
+.woopy-upgrade-page > h2:nth-child(6) > img:nth-child(1){
+  background-color: rgb(188, 122, 255) !important;
+  padding: 5px !important;
+  border-radius: 50px;
+  top: 4px !important;
+  position: relative;
+}
+
+.woopy-upgrade-page > h2:nth-child(10) > img:nth-child(1){
+  background-color: rgb(133, 201, 69) !important;
+  padding: 5px !important;
+  border-radius: 50px;
+  top: 4px !important;
+  position: relative;
+}
+
+.woopy-upgrade-page > h2:nth-child(3) > img:nth-child(1){
+  background-color: rgb(180, 185, 255) !important;
+  padding: 5px !important;
+  border-radius: 50px;
+  top: 4px !important;
+  position: relative;
+}
+
+.woopy-upgrade-page ul{
+    margin-left: .48%;
+}
+
+.confirm.button.button-primary{
+background: #007cba;
+   
+    border: none;
+    padding: 3px 20px;
+    font-size: 15px;
+    border-radius: 4px;
+   margin-left:10px;
+   margin-right: 10px;
+    margin-top: 20px;
+}
+.confirm.button.button-primary>a{
+ color: white!important;
+  cursor: pointer!important;
+}
+
+pre.warn{
+    background: #ffcaca;
+    padding: 1px;
+    border-left: #bd0000 5px solid;
+    border-radius: 2px;
+    width: 50%;
+    padding-left: 10px;
+}
+
+#edition-done{
+  display: none;
+}
+
+#simpbeat-progress {
+    width: 400px;
+    height: 60px;
+    padding: 15px;
+    margin: 20px 0 20px 20px;
+    text-align: center;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    transition: background-color 0.3s ease;
+}
+
+.simpbeat-progress-loading {
+    background-color: #0073aa;
+    animation: pulse .4s infinite alternate;
+}
+
+.simpbeat-progress-completed {
+    background-color: #28a745;
+}
+
+.simpbeat-progress-failed {
+    background-color: #dc3545;
+}
+
+/* Animación “latido” para el estado loading */
+@keyframes pulse {
+    0% {
+        background-color: #0073aa;
+    }   
+    100% {
+        background-color: #525252;
+    }
+}

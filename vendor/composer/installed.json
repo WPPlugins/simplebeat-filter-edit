@@ -1,0 +1,54 @@
+{
+    "packages": [
+        {
+            "name": "sebastopolys/ginsenghtml",
+            "version": "1.1.1",
+            "version_normalized": "1.1.1.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/sebastopolys/GinsengHtml.git",
+                "reference": "80072cba2191cd50bc1d280b629fcf2dea0d72fe"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/sebastopolys/GinsengHtml/zipball/80072cba2191cd50bc1d280b629fcf2dea0d72fe",
+                "reference": "80072cba2191cd50bc1d280b629fcf2dea0d72fe",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=7.4"
+            },
+            "time": "2024-07-09T01:09:17+00:00",
+            "type": "library",
+            "installation-source": "dist",
+            "autoload": {
+                "psr-4": {
+                    "GinsengHtml\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "GPL-2.0-only"
+            ],
+            "authors": [
+                {
+                    "name": "Sebastian Rossi",
+                    "email": "sebastopolys@gmail.com",
+                    "homepage": "https://github.com/sebastopolys"
+                }
+            ],
+            "description": "Html builder engine for PHP",
+            "keywords": [
+                "html",
+                "html engine"
+            ],
+            "support": {
+                "issues": "https://github.com/sebastopolys/GinsengHtml/issues",
+                "source": "https://github.com/sebastopolys/GinsengHtml/tree/V1.1.1"
+            },
+            "install-path": "../sebastopolys/ginsenghtml"
+        }
+    ],
+    "dev": true,
+    "dev-package-names": []
+}

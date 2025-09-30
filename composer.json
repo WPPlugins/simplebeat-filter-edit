@@ -1,0 +1,24 @@
+{
+    "name": "sebastopolys/simplebeatfilteredit",
+    "description": "A WP plugin to edit WC products.",
+    "homepage": "https://github.com/sebastopolys/WpWooChangeText",
+    "keywords": [
+        "php",
+        "wordpress"
+    ],
+    "authors": [
+        {
+            "name": "Sebastopolys",
+            "email": "sebastopolys@gmail.com",
+            "role": "Developer"
+        } 
+    ],
+    "license": "BSD-3-Clause",
+    "require": {
+        "php": "^7.4||^8.0",
+        "sebastopolys/ginsenghtml": "^1.1"
+    },
+    "autoload": {
+        "classmap": ["srcs"]
+    }
+}
