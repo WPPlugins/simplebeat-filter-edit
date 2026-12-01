@@ -13,6 +13,9 @@ class SimpBeatFEEditPrices
 
     public function editNewPrice(int $newprice, int $id)
     {
+        $product = wc_get_product( $id );
+        if($product->is_type( 'variable' )) return;
+
             if(!empty(get_post_meta( $id, '_sale_price')[0])){
                 $sprice = get_post_meta( $id, '_sale_price');       
                 update_post_meta( $id, '_price', intval($sprice[0]));
@@ -28,7 +31,9 @@ class SimpBeatFEEditPrices
     {
         if(!get_post_meta( $id, '_price')||!get_post_meta( $id, '_regular_price')) return;
         
-       
+        $product = wc_get_product( $id );
+        if($product->is_type( 'variable' )) return;
+
         $curr_price = intval(get_post_meta($id, '_price')[0]);
         $reg_price = intval(get_post_meta($id, '_regular_price')[0]);
         $mod_pr = $mod['mod_price'];        
@@ -77,7 +82,9 @@ class SimpBeatFEEditPrices
 
     public function salePriceManage(array $mod, int $id)
     {
-        $product = new \WC_Product($id);
+        $prod = wc_get_product( $id );
+        if($prod->is_type( 'variable' )) return;
+        $product = wc_get_product( $id );
 
         $sale_pr_set = $mod['set_on_sale']??NULL;
         $sale_pr_mode = $mod['on_sale_mod']??NULL;
@@ -112,5 +119,4 @@ class SimpBeatFEEditPrices
         }    
     }
 
-}
- 
+} 

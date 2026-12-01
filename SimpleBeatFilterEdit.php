@@ -9,7 +9,7 @@ namespace SimpleBeatFilterEdit;
  * Plugin Name:       SimpleBeat - Filter & Edit
  * Plugin URI:        https://woopy.cyou/
  * Description:       Lightweight, simple, yet effective and powerful plugin for bulk editing product prices and taxonomies.
- * Version:           1.0.1
+ * Version:           1.0.2
  * Author:            Sebastopolys
  * Author URI:        https://profiles.wordpress.org/sebastopolys/
  * License:           GPL v2 or later

@@ -1,10 +1,10 @@
 === SimpleBeat - Filter & Edit ===
 Contributors: woopyplugins, sebastopolys
-Tags: woocommerce product, edit products, edit price, product editor, on bulk
+Tags: bulk edit products, edit price, edit products
 Requires at least: 6.2
-Tested up to: 6.8
+Tested up to: 7.1.5
 Requires PHP: 8.2.0
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPL v2 or later
 
 Lightweight, simple, yet effective and powerful plugin for bulk editing product prices and taxonomies.
